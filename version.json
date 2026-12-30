@@ -1,9 +1,9 @@
 {
-  "app": "1.139",
+  "app": "1.141",
   "piezas": {
     "motor": "0.19",
     "voz": "claude-high",
     "dictado": "0.42"
   },
-  "apk": "IA-1.139.apk"
+  "apk": "IA-1.141.apk"
 }
